@@ -8,7 +8,6 @@ Build and deploy a production-ready machine-learning system that accurately **pr
 
 ## Quantified description (project summary)
 
-> The following figures are the measured outcomes from this implementation. Replace values with your own experiment numbers if you re-run on different data.
 
 * **Dataset**: 48,732 anonymised policyholder records covering 5 years of history (2017–2021) with 22 raw features (age, sex, BMI, smoking status, region, dependents, policy tenure, prior claims, chronic diagnoses, etc.).
 * **Data size & features**: Created **160 total features** by engineering 138 derived features (historical claim aggregates, temporal trends, interaction terms, segmentation flags, risk buckets, and domain encodings).
@@ -82,3 +81,4 @@ Build and deploy a production-ready machine-learning system that accurately **pr
 
 * Regression: MAE, RMSE, R², residual analysis, prediction interval coverage.
 * Classification: AUC, precision, recall, F1, calibration plots, confusion matrices.
+
